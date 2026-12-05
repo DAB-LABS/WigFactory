@@ -26,7 +26,7 @@ pyyaml>=6.0
 # a false statement about a good wig, so the gate refuses to start rather
 # than run without it (verify_wig.Hair).
 #
-# The range is HAIR's (1.4.0's pyproject), which no longer caps it: at run
+# The range is HAIR's (1.6.0's pyproject), which no longer caps it: at run
 # time HAIR uses whatever version the installed Home Assistant pins, and
 # Home Assistant 2026.11 ships 10.5.0. It resolves to 5.8.1 on Python 3.13,
 # because 8.x and later declare Requires-Python >=3.14, and to the newest
